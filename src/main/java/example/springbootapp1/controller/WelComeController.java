@@ -22,4 +22,8 @@ public class WelComeController {
         response.put("Status" , "Success");
         return ResponseEntity.ok(response);
     }
+    @GetMapping("/v3")
+    public static ResponseEntity<String> welcomeMessageV3(){
+        return ResponseEntity.ok("Success....");
+    }
 }
